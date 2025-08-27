@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Quest 5</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <h1>Career Quest 5</h1>
+    <p>Play • Grow • Work • Win</p>
+  </div>
+</header>
+
+<main>
+  <!-- Welcome Section -->
+  <section id="welcome" class="section">
+    <h2>Embark on Your Career Adventure</h2>
+    <p>Take the quiz, build your skill tree, and earn achievements!</p>
+    <div class="button-group">
+      <button class="btn" onclick="showQuiz()">Take Quiz</button>
+      <button class="btn" onclick="showProfile()">Skill Tree</button>
+      <button class="btn" onclick="showAchievements()">Achievements</button>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz" class="section hidden">
+    <h2>Career Quiz</h2>
+    <div id="quiz-questions" class="quiz-cards"></div>
+    <button class="btn submit" onclick="submitQuiz()">Submit Quiz</button>
+    <p id="quiz-result"></p>
+    <button class="btn back" onclick="goHome()">Back</button>
+  </section>
+
+  <!-- Skill Tree Section -->
+  <section id="profile" class="section hidden">
+    <h2>Your Skill Tree</h2>
+    <div id="skill-tree">
+      <canvas id="treeCanvas" width="800" height="500"></canvas>
+    </div>
+    <input type="text" id="skill-input" placeholder="Add a new skill">
+    <button class="btn" onclick="addSkill()">Add Skill</button>
+    <ul id="skill-list"></ul>
+    <button class="btn back" onclick="goHome()">Back</button>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section hidden">
+    <h2>Achievements</h2>
+    <div id="achievement-list" class="achievements-grid">
+      <p>No achievements yet. Complete tasks to unlock badges!</p>
+    </div>
+    <button class="btn back" onclick="goHome()">Back</button>
+  </section>
+</main>
+
+<footer>
+  <p>Career Quest 5 © 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
